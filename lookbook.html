@@ -1,0 +1,655 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tê Tê Shop — Phối đồ đẹp (Lookbook)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'starlight-gold': '#C89D4C',
+        'on-starlight-gold': '#111111',
+        'urban-dark': '#121214',
+        'on-urban-dark': '#F2F2F0',
+        'smoke-gray': '#F2F2F0',
+        'concrete-gray': '#E4E4DF',
+        'ink-black': '#111111',
+        'sage-green': '#C89D4C',
+        'on-sage-green': '#111111',
+        'sage-soft': '#F3EAD6',
+        'sage-muted': '#DFC48C',
+        'warm-cream': '#F2F2F0',
+        'milk-beige': '#E4E4DF',
+        'soft-charcoal': '#111111',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#121214',
+        'light-on-primary': '#F2F2F0',
+        'light-primary-container': '#F3EAD6',
+        'light-on-primary-container': '#111111',
+        'light-secondary': '#4A4A48',
+        'light-on-secondary': '#F2F2F0',
+        'light-surface': '#F2F2F0',
+        'light-surface-dim': '#DCDBD7',
+        'light-surface-container-low': '#ECECE9',
+        'light-surface-container': '#E4E4DF',
+        'light-surface-container-high': '#D8D8D2',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#4A4A48',
+        'light-outline': '#6E6E6A',
+        'light-outline-variant': '#CFCFC9',
+        'dark-primary': '#C89D4C',
+        'dark-on-primary': '#111111',
+        'dark-primary-container': '#3B311B',
+        'dark-on-primary-container': '#F3EAD6',
+        'dark-secondary': '#C8C8C4',
+        'dark-on-secondary': '#121214',
+        'dark-surface': '#121214',
+        'dark-surface-dim': '#0B0B0C',
+        'dark-surface-container-low': '#1A1A1D',
+        'dark-surface-container': '#222226',
+        'dark-surface-container-high': '#2C2C31',
+        'dark-on-surface': '#F2F2F0',
+        'dark-on-surface-variant': '#C8C6C3',
+        'dark-outline': '#8E8E8A',
+        'dark-outline-variant': '#3D3D42',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'rack-hover': '300ms',
+        'surface-enter': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'rack-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'rack-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .hotspot-shadow {
+      box-shadow: 0 12px 28px -6px rgba(17, 17, 17, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-soft selection:text-on-sage-green">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER CỐ ĐỊNH -->
+    <header class="sticky top-0 z-40 w-full bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant/80">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo TÊ TÊ SHOP -->
+        <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <path d="M29 14C29 10.6863 31.6863 8 35 8C38.3137 8 40.5 10.5 40.5 13.2C40.5 16.5 36.5 18 35 20.5" stroke="#111111" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M35 16.5C37.2 16.5 39.2 14.8 39.8 12.6" stroke="#C89D4C" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M35 20.5L13 28.5C11.5 29 11.8 31 13.4 31H26.5V52C26.5 53.1 27.4 54 28.5 54H30.5C31.6 54 32.5 53.1 32.5 52V31H35" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M35 20.5L57 28.5C58.5 29 58.2 31 56.6 31H43.5V52C43.5 53.1 42.6 54 41.5 54H39.5C38.4 54 37.5 53.1 37.5 52V31H35" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col leading-none">
+            <span class="font-headline text-title-lg uppercase tracking-widest text-light-on-surface" data-design-text-token="title-lg">TÊ TÊ SHOP</span>
+            <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-md">Streetwear / Urban</span>
+          </div>
+        </a>
+
+        <!-- Menu ở giữa (Phối đồ đẹp active) -->
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="../products/Products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Sản phẩm</a>
+          <a href="#top" class="font-label text-label-lg text-light-on-surface border-b-2 border-starlight-gold pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Phối đồ đẹp</a>
+          <a href="../fitting-room/FittingRoom.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Phòng thử đồ</a>
+        </nav>
+
+        <!-- Công cụ bên phải -->
+        <div class="flex items-center gap-gutter-md">
+          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1.5 transition-colors duration-state-change focus-within:border-light-primary">
+            <input id="header-search-input" type="search" aria-label="Tìm kiếm sản phẩm" placeholder="Tìm set đồ..." class="hidden w-40 bg-transparent border-none p-0 pr-2 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button id="header-search-toggle" type="button" aria-label="Mở tìm kiếm" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:text-starlight-gold transition-colors">
+              <span class="material-symbols-outlined text-[20px]">search</span>
+            </button>
+          </form>
+
+          <a href="../cart/Cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="header-cart-count" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">5</span>
+          </a>
+
+          <a href="../auth/Auth.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">Đăng nhập / Đăng ký</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 py-12">
+      <div class="max-w-7xl mx-auto px-page-margin">
+
+        <!-- 1. TIÊU ĐỀ & BỘ LỌC PHONG CÁCH -->
+        <div class="flex flex-col gap-gutter-lg mb-12">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
+            <a href="../home/Home.html" class="hover:text-light-on-surface transition-colors" data-design-text-token="label-md">Trang chủ</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-light-on-surface" data-design-text-token="label-md">Phối đồ đẹp</span>
+          </nav>
+
+          <div class="max-w-2xl flex flex-col gap-2">
+            <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Cảm hứng phối đồ Urban Streetwear
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Gợi ý những bản phối hoodie, bomber, cargo và denim wash đậm chất đường phố TÊ TÊ SHOP.
+            </p>
+          </div>
+
+          <!-- Bộ lọc phong cách -->
+          <div id="style-filters" class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Lọc theo phong cách">
+            <button type="button" data-style="all" class="style-pill px-4 py-2 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-lg transition-colors">
+              <span data-design-text-token="label-lg">Tất cả</span>
+            </button>
+            <button type="button" data-style="dao-pho" class="style-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+              <span data-design-text-token="label-lg">Dạo phố cuối tuần</span>
+            </button>
+            <button type="button" data-style="night-out" class="style-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+              <span data-design-text-token="label-lg">Urban Night</span>
+            </button>
+            <button type="button" data-style="ca-phe" class="style-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+              <span data-design-text-token="label-lg">Cà phê &amp; Studio</span>
+            </button>
+            <button type="button" data-style="layering" class="style-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+              <span data-design-text-token="label-lg">Layering</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. LƯỚI ẢNH NGHỆ THUẬT (EDITORIAL MASONRY GRID 3 CỘT) -->
+        <div id="lookbook-masonry" class="columns-1 md:columns-2 lg:columns-3 gap-gutter-xl space-y-8">
+
+          <!-- SET 1: URBAN COFFEE DROP (Có Hotspot đang mở popup minh họa trạng thái hover) -->
+          <article data-look-card data-style="ca-phe" class="break-inside-avoid rounded-xl bg-light-surface-container p-gutter-md border border-light-outline-variant/80 flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqBxB1Wbrixs3MrFe_B164fQrAHlCuDnkUdOgnNWW6qJ_VptPbONKM4TmsC8f6l5o3Qag5rFBburEqKQZK2GBmD0_uwoeIO6KqBr_RckTe1B71pxNAqLRj2BDnLzcknPVI1dqYz-nJMJX5z0f3sT01lN1JU4g8fE0QRD3Pn1700meGAatxGSQlOXizS21XGDGEnlpBckS4wOf9It1sbSLzKdEHNMtef_drcZTz3N0eyLB5" alt="Set Urban Coffee Drop với Hoodie Boxy và Jeans Wash" class="w-full h-auto object-cover">
+
+              <!-- Hotspot 1 (Đang mở popup minh họa hover) -->
+              <div class="group absolute top-[34%] left-[26%] z-20">
+                <button type="button" aria-label="Xem Hoodie Boxy Đen Khói" class="w-7 h-7 rounded-full bg-urban-dark border-2 border-starlight-gold flex items-center justify-center shadow-md">
+                  <span class="w-2.5 h-2.5 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 backdrop-blur-sm p-2.5 border border-urban-dark/30 hotspot-shadow flex items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-title text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Hoodie Boxy Đen</p>
+                    <p class="font-body text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">790.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Hoodie Boxy Đen Khói" class="px-2.5 py-1.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Hotspot 2 -->
+              <div class="group absolute top-[68%] left-[48%] z-10">
+                <button type="button" aria-label="Xem Quần Jeans Ống Rộng Wash" class="w-6 h-6 rounded-full bg-urban-dark/90 border border-starlight-gold flex items-center justify-center shadow-sm hover:scale-110 transition-transform">
+                  <span class="w-2 h-2 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="hidden group-hover:flex absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 p-2.5 border border-light-outline-variant hotspot-shadow items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Jeans Wash Xám</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">820.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Quần Jeans Ống Rộng Wash" class="px-2 py-1 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Urban Coffee Drop</h2>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">2.100.000₫</span>
+              </div>
+              <ul class="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+                <li data-design-text-token="body-md">• Hoodie Boxy Đen Khói</li>
+                <li data-design-text-token="body-md">• Quần Jeans Ống Rộng Wash</li>
+                <li data-design-text-token="body-md">• Túi Đeo Chéo Technical</li>
+              </ul>
+              <div class="flex flex-col gap-2 pt-1">
+                <a href="../fitting-room/FittingRoom.html" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                  <span data-design-text-token="label-md">Thử cả set tại Phòng Thử Đồ</span>
+                </a>
+                <button type="button" data-add-set="Urban Coffee Drop" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Thêm cả set vào giỏ</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 2: DOWNTOWN BOMBER -->
+          <article data-look-card data-style="dao-pho" class="break-inside-avoid rounded-xl bg-light-surface-container p-gutter-md border border-light-outline-variant/80 flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAd32gqPhR01-S_JrY2NnAWhDKeGgRTN_AAwuLJkBzTHFqzJi8fDDS4T484qsMsPF3jFL5ObsRqxyKqHOBfCRGwysMAXVENCgb8ghwSXaJUmS0vMp6g6T_3MhqwAW60ayM3d6SkynP3od5WaQJ7iXV6trtMxF6b4pzMv2qYx7-GPxES_5PtVLQVbxLzeZWmsHKB3gWNLHCorxdlz5pyCrJTpqyk79Ap_LEwRtyKw6c0ykw" alt="Set Downtown Bomber với Áo khoác Bomber và Quần Cargo" class="w-full h-auto object-cover">
+
+              <div class="group absolute top-[38%] left-[42%] z-10">
+                <button type="button" aria-label="Xem Áo khoác Bomber Urban Gold" class="w-6 h-6 rounded-full bg-urban-dark/90 border border-starlight-gold flex items-center justify-center shadow-sm hover:scale-110 transition-transform">
+                  <span class="w-2 h-2 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="hidden group-hover:flex absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 p-2.5 border border-light-outline-variant hotspot-shadow items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Bomber Urban Gold</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">1.190.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Áo khoác Bomber Urban Gold" class="px-2 py-1 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Downtown Bomber</h2>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">2.390.000₫</span>
+              </div>
+              <ul class="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+                <li data-design-text-token="body-md">• Áo khoác Bomber Urban Gold</li>
+                <li data-design-text-token="body-md">• Áo thun Graphic TÊ TÊ SHOP</li>
+                <li data-design-text-token="body-md">• Quần Cargo Túi Hộp</li>
+              </ul>
+              <div class="flex flex-col gap-2 pt-1">
+                <a href="../fitting-room/FittingRoom.html" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                  <span data-design-text-token="label-md">Thử cả set tại Phòng Thử Đồ</span>
+                </a>
+                <button type="button" data-add-set="Downtown Bomber" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Thêm cả set vào giỏ</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 3: CONCRETE LAYERING -->
+          <article data-look-card data-style="layering" class="break-inside-avoid rounded-xl bg-light-surface-container p-gutter-md border border-light-outline-variant/80 flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUS4XVkpP_83IuaSj7bjP--v9phkjRIz5wTik9Vs5TWtcv6QqMBPiPhwyUs8JWuDDecJo0Fd2hw7QjtPJLj9JRxOl54VVxq1J3VZi7iVqA2a2NEAuwEjvnfOX8Jp92XnvxSLEBJK_WJgYVKU7QPqOXqkzjERXNCo-LfGxITGsgrHtUtHQazXF6jyyvb8k20UlwTEAhG-QzZikgcsGo9GXVJylgZ3h_u5gESRLD93DCq9fJ" alt="Set Concrete Layering với Overshirt Kẻ Urban và Cargo" class="w-full h-auto object-cover">
+
+              <div class="group absolute top-[38%] left-[46%] z-10">
+                <button type="button" aria-label="Xem Overshirt Kẻ Urban Gold" class="w-6 h-6 rounded-full bg-urban-dark/90 border border-starlight-gold flex items-center justify-center shadow-sm hover:scale-110 transition-transform">
+                  <span class="w-2 h-2 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="hidden group-hover:flex absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 p-2.5 border border-light-outline-variant hotspot-shadow items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Overshirt Urban</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">680.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Overshirt Kẻ Urban Gold" class="px-2 py-1 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Concrete Layering</h2>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">1.430.000₫</span>
+              </div>
+              <ul class="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+                <li data-design-text-token="body-md">• Overshirt Kẻ Urban Gold</li>
+                <li data-design-text-token="body-md">• Quần Cargo Túi Hộp</li>
+              </ul>
+              <div class="flex flex-col gap-2 pt-1">
+                <a href="../fitting-room/FittingRoom.html" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                  <span data-design-text-token="label-md">Thử cả set tại Phòng Thử Đồ</span>
+                </a>
+                <button type="button" data-add-set="Concrete Layering" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Thêm cả set vào giỏ</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 4: NIGHT OUT CARGO -->
+          <article data-look-card data-style="night-out" class="break-inside-avoid rounded-xl bg-light-surface-container p-gutter-md border border-light-outline-variant/80 flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVase0esrirZ3af6XNxLqLTEu4MtgQ4YEH9ZiRdkwabCfHw7Fl4zkSDNs9v2YYM5mP2n0h9qUyOkp0Ait9zaI2B2S9QDrJwzRLS4m4pXTbhkewt9qTskfnZWV78AfSDv-ob-rGv-bMmYpR8UV_ayKWw7t_GBfHy5kG5DUbKavQx5cTbylrT6abj-QOcwC9g_J-siuGPI075xKJ201Y4j4b7NgprTCEFUXWQPIz-82cZoZlMYD2IQ" alt="Set Night Out Cargo TÊ TÊ SHOP" class="w-full h-auto object-cover">
+
+              <div class="group absolute top-[35%] left-[48%] z-10">
+                <button type="button" aria-label="Xem Hoodie Boxy Đen Khói" class="w-6 h-6 rounded-full bg-urban-dark/90 border border-starlight-gold flex items-center justify-center shadow-sm hover:scale-110 transition-transform">
+                  <span class="w-2 h-2 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="hidden group-hover:flex absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 p-2.5 border border-light-outline-variant hotspot-shadow items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Hoodie Boxy Đen</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">790.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Hoodie Boxy Đen Khói" class="px-2 py-1 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Night Out Cargo</h2>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">1.540.000₫</span>
+              </div>
+              <ul class="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+                <li data-design-text-token="body-md">• Hoodie Boxy Đen Khói</li>
+                <li data-design-text-token="body-md">• Quần Cargo Túi Hộp</li>
+              </ul>
+              <div class="flex flex-col gap-2 pt-1">
+                <a href="../fitting-room/FittingRoom.html" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                  <span data-design-text-token="label-md">Thử cả set tại Phòng Thử Đồ</span>
+                </a>
+                <button type="button" data-add-set="Night Out Cargo" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Thêm cả set vào giỏ</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 5: STUDIO DENIM WASH -->
+          <article data-look-card data-style="dao-pho" class="break-inside-avoid rounded-xl bg-light-surface-container p-gutter-md border border-light-outline-variant/80 flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPJjjhEISPO6EMbkVIe2Efz9U026f00l22_kY_wzRRHe62xNHwuwYyX7p5IPoMhLZ_nSR4F4a1vj_i_aMtCEHGeWNaMtZxgrm6_EPdRk_k36YXV65mKtlpIolrZgKUy9cncQNTqhICukONXiG_9YPW1HeNWSk6dn8nDg2ARhGXQ1QbCZJMoqP4eVaXgybnZvZv_xhCKrAkBS30_DTC7P_6ByQglM_H0xZW8m1yx7PdMQ6lXxONrphA0A" alt="Set Studio Denim Wash TÊ TÊ SHOP" class="w-full h-auto object-cover">
+
+              <div class="group absolute top-[40%] left-[44%] z-10">
+                <button type="button" aria-label="Xem Áo khoác Bomber Urban Gold" class="w-6 h-6 rounded-full bg-urban-dark/90 border border-starlight-gold flex items-center justify-center shadow-sm hover:scale-110 transition-transform">
+                  <span class="w-2 h-2 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="hidden group-hover:flex absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 p-2.5 border border-light-outline-variant hotspot-shadow items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Bomber Urban Gold</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">1.190.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Áo khoác Bomber Urban Gold" class="px-2 py-1 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Studio Denim Wash</h2>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">2.460.000₫</span>
+              </div>
+              <ul class="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+                <li data-design-text-token="body-md">• Áo khoác Bomber Urban Gold</li>
+                <li data-design-text-token="body-md">• Áo thun Graphic TÊ TÊ SHOP</li>
+                <li data-design-text-token="body-md">• Quần Jeans Ống Rộng Wash</li>
+              </ul>
+              <div class="flex flex-col gap-2 pt-1">
+                <a href="../fitting-room/FittingRoom.html" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                  <span data-design-text-token="label-md">Thử cả set tại Phòng Thử Đồ</span>
+                </a>
+                <button type="button" data-add-set="Studio Denim Wash" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Thêm cả set vào giỏ</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 6: TÊ TÊ SHOP VARSITY -->
+          <article data-look-card data-style="night-out" class="break-inside-avoid rounded-xl bg-light-surface-container p-gutter-md border border-light-outline-variant/80 flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrARZNvQ8dTJAsi9yiuWdfJDJwz0cvyi4O5xVPdLSQ9O1ULOgEBqFejhaCk4JlV7QRmim2sKU6rZ8t_pbKu7vR7rTBkVJ_zlhMJ3JwqfvJBqe_kZfFloL-sW-FtkPUS7snthgZngpCwhAaKY7vGBQ1hzNLM2LYfYv6-dUphhxkhPrPTGefqp4eufnUcvuFyixrOExBYL15I8D53SZQ59f1dNGIVqBVcd7nw7bSeqKuLHqIQsew6PQ6Hx" alt="Set TÊ TÊ SHOP Varsity &amp; Hoodie" class="w-full h-auto object-cover">
+
+              <div class="group absolute top-[35%] left-[46%] z-10">
+                <button type="button" aria-label="Xem Áo khoác Varsity Bê Tông" class="w-6 h-6 rounded-full bg-urban-dark/90 border border-starlight-gold flex items-center justify-center shadow-sm hover:scale-110 transition-transform">
+                  <span class="w-2 h-2 rounded-full bg-starlight-gold"></span>
+                </button>
+                <div class="hidden group-hover:flex absolute left-8 -top-3 w-48 rounded-lg bg-light-surface/95 p-2.5 border border-light-outline-variant hotspot-shadow items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Varsity Bê Tông</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">1.490.000₫</p>
+                  </div>
+                  <button type="button" data-add-item="Áo khoác Varsity Bê Tông" class="px-2 py-1 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md shrink-0">
+                    <span data-design-text-token="label-md">Thêm</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">TÊ TÊ SHOP Varsity</h2>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">1.810.000₫</span>
+              </div>
+              <ul class="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+                <li data-design-text-token="body-md">• Áo khoác Varsity Bê Tông</li>
+                <li data-design-text-token="body-md">• Mũ Lưỡi Trai TÊ TÊ SHOP</li>
+              </ul>
+              <div class="flex flex-col gap-2 pt-1">
+                <a href="../fitting-room/FittingRoom.html" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                  <span data-design-text-token="label-md">Thử cả set tại Phòng Thử Đồ</span>
+                </a>
+                <button type="button" data-add-set="TÊ TÊ SHOP Varsity" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Thêm cả set vào giỏ</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER TỐI GIẢN 4 CỘT (ĐỒNG BỘ TOÀN BỘ TÊ TÊ SHOP) -->
+    <footer class="bg-urban-dark text-on-urban-dark border-t border-dark-outline-variant/40 mt-8">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-md">
+            <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm">
+              <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+                <path d="M29 14C29 10.6863 31.6863 8 35 8C38.3137 8 40.5 10.5 40.5 13.2C40.5 16.5 36.5 18 35 20.5" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round"></path>
+                <path d="M35 16.5C37.2 16.5 39.2 14.8 39.8 12.6" stroke="#C89D4C" stroke-width="2.2" stroke-linecap="round"></path>
+                <path d="M35 20.5L13 28.5C11.5 29 11.8 31 13.4 31H26.5V52C26.5 53.1 27.4 54 28.5 54H30.5C31.6 54 32.5 53.1 32.5 52V31H35" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M35 20.5L57 28.5C58.5 29 58.2 31 56.6 31H43.5V52C43.5 53.1 42.6 54 41.5 54H39.5C38.4 54 37.5 53.1 37.5 52V31H35" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <span class="font-headline text-title-lg text-on-urban-dark uppercase tracking-widest" data-design-text-token="title-lg">TÊ TÊ SHOP</span>
+            </a>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Thương hiệu thời trang đường phố Urban đề cao phom dáng boxy cá tính, chất liệu heavyweight dày dặn và dấu ấn vàng ánh sao nổi bật.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-on-urban-dark mb-1" data-design-text-token="title-md">Liên kết nhanh</h3>
+            <a href="../home/Home.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Trang chủ</a>
+            <a href="../products/Products.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Sản phẩm nổi bật</a>
+            <a href="#top" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Góc phối đồ đẹp</a>
+            <a href="../fitting-room/FittingRoom.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Phòng thử đồ</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-on-urban-dark mb-1" data-design-text-token="title-md">Chính sách hỗ trợ</h3>
+            <a href="#top" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Hướng dẫn chọn kích cỡ</a>
+            <a href="#top" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Chính sách đổi trả 14 ngày</a>
+            <a href="#top" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Giao hàng &amp; thanh toán</a>
+            <a href="#top" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Bảo mật thông tin</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-on-urban-dark mb-1" data-design-text-token="title-md">Liên hệ &amp; Kết nối</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">42 Nguyễn Trãi, Quận 1, TP. Hồ Chí Minh</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">Hotline: 0901 234 567</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">studio@TÊ TÊ SHOP.vn</p>
+            <div class="flex items-center gap-gutter-md pt-2">
+              <a href="#top" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">Instagram</a>
+              <a href="#top" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">Facebook</a>
+              <a href="#top" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">TikTok</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-dark-outline-variant/40 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 TÊ TÊ SHOP. Bật chất Urban mỗi ngày.</p>
+          <p class="font-label text-label-md text-starlight-gold uppercase tracking-wider" data-design-text-token="label-md">STREETWEAR / URBAN</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Toast thông báo nhẹ -->
+  <div id="toast-banner" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden items-center gap-gutter-sm px-4 py-3 rounded-lg bg-urban-dark text-on-urban-dark shadow-lg">
+    <span class="material-symbols-outlined text-[18px] text-starlight-gold">check_circle</span>
+    <span id="toast-message" class="font-label text-label-md" data-design-text-token="label-md">Đã thêm vào giỏ hàng</span>
+  </div>
+
+  <script>
+    (function () {
+      const searchToggle = document.getElementById('header-search-toggle');
+      const searchInput = document.getElementById('header-search-input');
+      if (searchToggle && searchInput) {
+        searchToggle.addEventListener('click', function () {
+          const isHidden = searchInput.classList.contains('hidden');
+          if (isHidden) {
+            searchInput.classList.remove('hidden');
+            searchInput.focus();
+          } else if (!searchInput.value.trim()) {
+            searchInput.classList.add('hidden');
+          }
+        });
+      }
+
+      // Style filter pills
+      const stylePills = document.querySelectorAll('.style-pill');
+      const lookCards = document.querySelectorAll('[data-look-card]');
+      stylePills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          const style = pill.getAttribute('data-style');
+          stylePills.forEach(function (p) {
+            p.classList.remove('bg-starlight-gold', 'text-on-starlight-gold');
+            p.classList.add('bg-light-surface-container', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant/80');
+          });
+          pill.classList.add('bg-starlight-gold', 'text-on-starlight-gold');
+          pill.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant/80');
+
+          lookCards.forEach(function (card) {
+            if (style === 'all' || card.getAttribute('data-style') === style) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Add item / set toast & cart badge
+      let cartTotal = 5;
+      const cartCountEl = document.getElementById('header-cart-count');
+      const toastEl = document.getElementById('toast-banner');
+      const toastMsgEl = document.getElementById('toast-message');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        if (!toastEl || !toastMsgEl) return;
+        toastMsgEl.textContent = msg;
+        toastEl.classList.remove('hidden');
+        toastEl.classList.add('flex');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.add('hidden');
+          toastEl.classList.remove('flex');
+        }, 2200);
+      }
+
+      document.querySelectorAll('[data-add-item]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          cartTotal += 1;
+          if (cartCountEl) cartCountEl.textContent = String(cartTotal);
+          const name = btn.getAttribute('data-add-item') || 'Sản phẩm';
+          showToast('Đã thêm "' + name + '" vào giỏ hàng');
+        });
+      });
+
+      document.querySelectorAll('[data-add-set]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          cartTotal += 2;
+          if (cartCountEl) cartCountEl.textContent = String(cartTotal);
+          const setName = btn.getAttribute('data-add-set') || 'Set đồ';
+          showToast('Đã thêm cả set "' + setName + '" vào giỏ hàng');
+        });
+      });
+    })();
+  </script>
+
+<script src="app.js"></script>
+</body></html>
