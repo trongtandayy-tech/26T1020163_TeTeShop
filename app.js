@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     'lookbook': 'lookbook.html',
     'sản phẩm': 'san-pham.html',
     'cửa hàng': 'san-pham.html',
-    'shop': 'san-pham.html',
     'product': 'san-pham.html',
     'đăng nhập': 'dang-nhap.html',
     'đăng ký': 'dang-nhap.html',
@@ -34,13 +33,19 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function resolveTarget(el) {
-    if (isCartButton(el)) return 'gio-hang.html';
-
     const text = el.textContent.replace(/\s+/g, ' ').trim().toLowerCase();
     const aria = (el.getAttribute('aria-label') || el.getAttribute('title') || '').toLowerCase();
     const href = (el.getAttribute('href') || '').toLowerCase();
 
-    // Tìm từ khóa nằm bất kỳ vị trí nào trong nút (kể cả khi có icon đứng trước)
+    // 1. Ưu tiên Logo thương hiệu "Tê Tê Shop" luôn trỏ về Trang chủ
+    if (text.includes('tê tê shop') || text.includes('streetwear / urban')) {
+      return 'index.html';
+    }
+
+    // 2. Nút icon giỏ hàng trên Header
+    if (isCartButton(el)) return 'gio-hang.html';
+
+    // 3. Các nút điều hướng khác
     for (const [key, target] of Object.entries(pathMap)) {
       if (text.includes(key) || aria.includes(key)) return target;
     }
@@ -50,13 +55,11 @@ document.addEventListener('DOMContentLoaded', () => {
     return null;
   }
 
-  // Ghi đè sẵn href của tất cả thẻ <a>
   document.querySelectorAll('a').forEach(a => {
     const target = resolveTarget(a);
     if (target) a.setAttribute('href', target);
   });
 
-  // Chặn sự kiện click cũ của Stitch và điều hướng sang đúng trang
   document.addEventListener('click', (e) => {
     const el = e.target.closest('a, button');
     if (!el) return;
