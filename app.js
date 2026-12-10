@@ -1,53 +1,81 @@
 document.addEventListener('DOMContentLoaded', () => {
   const pathMap = {
-    'home': 'index.html',
-    'trang chủ': 'index.html',
-    'shop': 'san-pham.html',
-    'product': 'san-pham.html',
+    'phòng thử đồ': 'phong-thu-do.html',
+    'vào phòng thử': 'phong-thu-do.html',
+    'thử đồ nhanh': 'phong-thu-do.html',
+    'thử đồ': 'phong-thu-do.html',
+    'try-on': 'phong-thu-do.html',
+    'tryon': 'phong-thu-do.html',
+    'giỏ hàng': 'gio-hang.html',
+    'thêm vào giỏ': 'gio-hang.html',
+    'cart': 'gio-hang.html',
+    'phối đồ': 'lookbook.html',
+    'lookbook': 'lookbook.html',
     'sản phẩm': 'san-pham.html',
     'cửa hàng': 'san-pham.html',
-    'lookbook': 'lookbook.html',
-    'phối đồ': 'lookbook.html',
-    'tryon': 'phong-thu-do.html',
-    'try-on': 'phong-thu-do.html',
-    'phòng thử đồ': 'phong-thu-do.html',
-    'thử đồ': 'phong-thu-do.html',
-    'cart': 'gio-hang.html',
-    'giỏ hàng': 'gio-hang.html',
+    'shop': 'san-pham.html',
+    'product': 'san-pham.html',
+    'đăng nhập': 'dang-nhap.html',
+    'đăng ký': 'dang-nhap.html',
     'login': 'dang-nhap.html',
     'auth': 'dang-nhap.html',
-    'đăng nhập': 'dang-nhap.html',
-    'đăng ký': 'dang-nhap.html'
+    'trang chủ': 'index.html',
+    'home': 'index.html'
   };
 
-  function resolveTarget(href, text) {
-    const raw = (href + ' ' + text).toLowerCase();
+  function isCartButton(el) {
+    if (!el.closest('header, nav')) return false;
+    const text = el.textContent.trim().toLowerCase();
+    const aria = (el.getAttribute('aria-label') || el.getAttribute('title') || '').toLowerCase();
+    const html = el.innerHTML.toLowerCase();
+    const hasBadgeNumber = /\b[0-9]+\b/.test(text) && text.length <= 15;
+    const hasCartKeyword = aria.includes('giỏ') || aria.includes('cart') || aria.includes('bag') || html.includes('shopping_bag') || html.includes('local_mall');
+    return hasBadgeNumber || hasCartKeyword;
+  }
+
+  function resolveTarget(el) {
+    if (isCartButton(el)) return 'gio-hang.html';
+
+    const text = el.textContent.replace(/\s+/g, ' ').trim().toLowerCase();
+    const aria = (el.getAttribute('aria-label') || el.getAttribute('title') || '').toLowerCase();
+    const href = (el.getAttribute('href') || '').toLowerCase();
+
+    // Tìm từ khóa nằm bất kỳ vị trí nào trong nút (kể cả khi có icon đứng trước)
     for (const [key, target] of Object.entries(pathMap)) {
-      if (raw.includes(key)) return target;
+      if (text.includes(key) || aria.includes(key)) return target;
+    }
+    for (const [key, target] of Object.entries(pathMap)) {
+      if (href.includes(key)) return target;
     }
     return null;
   }
 
-  // Bắt toàn bộ click ở cấp độ capture (chặn trước cả script gốc của Stitch)
+  // Ghi đè sẵn href của tất cả thẻ <a>
+  document.querySelectorAll('a').forEach(a => {
+    const target = resolveTarget(a);
+    if (target) a.setAttribute('href', target);
+  });
+
+  // Chặn sự kiện click cũ của Stitch và điều hướng sang đúng trang
   document.addEventListener('click', (e) => {
     const el = e.target.closest('a, button');
     if (!el) return;
-    const href = el.getAttribute('href') || '';
-    const text = el.textContent.trim();
-    const target = resolveTarget(href, text);
 
-    if (target && (href.includes('.html') || href.startsWith('/') || el.tagName === 'A')) {
+    if (el.textContent.toLowerCase().includes('thanh toán')) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      alert('Đặt hàng thành công! Cảm ơn bạn đã mua sắm tại Tê Tê Shop.');
+      window.location.href = 'index.html';
+      return;
+    }
+
+    const target = resolveTarget(el);
+    if (target) {
       e.preventDefault();
       e.stopImmediatePropagation();
       window.location.href = target;
     }
   }, true);
-
-  // Sửa sẵn href trên tất cả thẻ <a>
-  document.querySelectorAll('a').forEach(a => {
-    const target = resolveTarget(a.getAttribute('href') || '', a.textContent.trim());
-    if (target) a.setAttribute('href', target);
-  });
 
   // Hiệu ứng kệ treo đồ di chuột nhô ra
   const style = document.createElement('style');
