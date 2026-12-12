@@ -135,101 +135,114 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
   </style>
 </head>
-<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-soft selection:text-on-sage-green">
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-soft selection:text-on-sage-green overflow-x-hidden">
+  <div class="min-h-[1024px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- HEADER CỐ ĐỊNH -->
     <header class="sticky top-0 z-40 w-full bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant/80">
-      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
-        <!-- Logo TÊ TÊ SHOP -->
-        <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1">
-          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-2 md:gap-gutter-lg">
+        <!-- Logo Tê Tê Shop -->
+        <a href="../home/Home.html" class="inline-flex items-center gap-2 md:gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0 md:w-9 md:h-9">
             <path d="M29 14C29 10.6863 31.6863 8 35 8C38.3137 8 40.5 10.5 40.5 13.2C40.5 16.5 36.5 18 35 20.5" stroke="#111111" stroke-width="2.2" stroke-linecap="round"></path>
             <path d="M35 16.5C37.2 16.5 39.2 14.8 39.8 12.6" stroke="#C89D4C" stroke-width="2.2" stroke-linecap="round"></path>
             <path d="M35 20.5L13 28.5C11.5 29 11.8 31 13.4 31H26.5V52C26.5 53.1 27.4 54 28.5 54H30.5C31.6 54 32.5 53.1 32.5 52V31H35" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
             <path d="M35 20.5L57 28.5C58.5 29 58.2 31 56.6 31H43.5V52C43.5 53.1 42.6 54 41.5 54H39.5C38.4 54 37.5 53.1 37.5 52V31H35" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
           <div class="flex flex-col leading-none">
-            <span class="font-headline text-title-lg uppercase tracking-widest text-light-on-surface" data-design-text-token="title-lg">TÊ TÊ SHOP</span>
-            <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-md">Streetwear / Urban</span>
+            <span class="font-headline text-base md:text-title-lg uppercase tracking-widest text-light-on-surface whitespace-nowrap" data-design-text-token="title-lg">Tê Tê Shop</span>
+            <span class="hidden sm:block font-label text-[10px] md:text-label-md uppercase tracking-wider text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-md">Streetwear / Urban</span>
           </div>
         </a>
 
         <!-- Menu ở giữa (Sản phẩm active) -->
         <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Trang chủ</a>
-          <a href="#top" class="font-label text-label-lg text-light-on-surface border-b-2 border-starlight-gold pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Sản phẩm</a>
-          <a href="../lookbook/Lookbook.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Phối đồ đẹp</a>
-          <a href="../fitting-room/FittingRoom.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Phòng thử đồ</a>
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="#top" class="font-label text-label-lg text-light-on-surface border-b-2 border-starlight-gold pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Sản phẩm</a>
+          <a href="../lookbook/Lookbook.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phối đồ đẹp</a>
+          <a href="../fitting-room/FittingRoom.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phòng thử đồ</a>
         </nav>
 
         <!-- Công cụ bên phải -->
-        <div class="flex items-center gap-gutter-md">
-          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1.5 transition-colors duration-state-change focus-within:border-light-primary">
-            <input id="header-search-input" type="search" aria-label="Tìm kiếm sản phẩm" placeholder="Tìm hoodie, cargo..." class="hidden w-40 bg-transparent border-none p-0 pr-2 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <div class="flex items-center gap-1.5 md:gap-gutter-md shrink-0">
+          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-2 py-1 md:px-2.5 md:py-1.5 transition-colors duration-state-change focus-within:border-light-primary">
+            <input id="header-search-input" type="search" aria-label="Tìm kiếm sản phẩm" placeholder="Tìm hoodie..." class="hidden w-24 sm:w-40 bg-transparent border-none p-0 pr-1.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
             <button id="header-search-toggle" type="button" aria-label="Mở tìm kiếm" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:text-starlight-gold transition-colors">
               <span class="material-symbols-outlined text-[20px]">search</span>
             </button>
           </form>
 
-          <a href="../cart/Cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <a href="../cart/Cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change shrink-0">
             <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
-            <span id="header-cart-count" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">5</span>
+            <span id="header-cart-count" class="absolute -top-1 -right-1 min-w-[18px] md:min-w-[20px] h-4.5 md:h-5 px-1 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">5</span>
           </a>
 
-          <a href="../auth/Auth.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors duration-state-change whitespace-nowrap">
+          <a href="../auth/Auth.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden md:inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors duration-state-change whitespace-nowrap">
             <span data-design-text-token="label-lg">Đăng nhập / Đăng ký</span>
           </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
         </div>
       </div>
+
+      <!-- Menu trượt gọn gàng cho Mobile -->
+      <nav id="mobile-nav-drawer" aria-label="Menu di động" class="hidden lg:hidden border-t border-light-outline-variant/80 bg-light-surface px-4 py-4 flex-col gap-2">
+        <a href="../home/Home.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Trang chủ</a>
+        <a href="#top" class="px-3 py-2.5 rounded-md bg-light-surface-container font-label text-label-lg text-light-on-surface border-l-4 border-starlight-gold">Sản phẩm</a>
+        <a href="../lookbook/Lookbook.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phối đồ đẹp</a>
+        <a href="../fitting-room/FittingRoom.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phòng thử đồ</a>
+        <a href="../auth/Auth.html" class="mt-2 w-full inline-flex items-center justify-center px-4 py-3 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors">Đăng nhập / Đăng ký</a>
+      </nav>
     </header>
 
-    <main id="top" class="flex-1 py-12">
-      <div class="max-w-7xl mx-auto px-page-margin">
+    <main id="top" class="flex-1 py-8 md:py-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin">
 
         <!-- 1. BREADCRUMB, TIÊU ĐỀ & TAB DANH MỤC VIÊN THUỐC -->
-        <div class="flex flex-col gap-gutter-lg mb-10">
+        <div class="flex flex-col gap-4 md:gap-gutter-lg mb-8 md:mb-10">
           <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
             <a href="../home/Home.html" class="hover:text-light-on-surface transition-colors" data-design-text-token="label-md">Trang chủ</a>
             <span aria-hidden="true">/</span>
             <span class="text-light-on-surface" data-design-text-token="label-md">Tất cả sản phẩm</span>
           </nav>
 
-          <div class="flex flex-col gap-2">
-            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Tất cả sản phẩm</h1>
-            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+          <div class="flex flex-col gap-1.5 md:gap-2">
+            <h1 class="font-headline text-2xl md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Tất cả sản phẩm</h1>
+            <p class="font-body text-sm md:text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
               Streetwear phom boxy, chất liệu cotton heavyweight &amp; ripstop đậm chất Urban
             </p>
           </div>
 
           <!-- Tab danh mục dạng viên thuốc bo tròn -->
-          <div id="category-tabs" class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Danh mục sản phẩm">
-            <button type="button" data-cat="all" class="cat-pill px-4 py-2 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-lg transition-colors">
+          <div id="category-tabs" class="flex flex-wrap items-center gap-2 md:gap-gutter-sm" role="tablist" aria-label="Danh mục sản phẩm">
+            <button type="button" data-cat="all" class="cat-pill px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-xs md:text-label-lg transition-colors">
               <span data-design-text-token="label-lg">Tất cả</span>
             </button>
-            <button type="button" data-cat="hoodie" class="cat-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+            <button type="button" data-cat="hoodie" class="cat-pill px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-xs md:text-label-lg transition-colors">
               <span data-design-text-token="label-lg">Hoodie</span>
             </button>
-            <button type="button" data-cat="ao-thun" class="cat-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+            <button type="button" data-cat="ao-thun" class="cat-pill px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-xs md:text-label-lg transition-colors">
               <span data-design-text-token="label-lg">Áo thun Graphic</span>
             </button>
-            <button type="button" data-cat="ao-khoac" class="cat-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+            <button type="button" data-cat="ao-khoac" class="cat-pill px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-xs md:text-label-lg transition-colors">
               <span data-design-text-token="label-lg">Áo khoác</span>
             </button>
-            <button type="button" data-cat="quan-cargo" class="cat-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+            <button type="button" data-cat="quan-cargo" class="cat-pill px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-xs md:text-label-lg transition-colors">
               <span data-design-text-token="label-lg">Quần Cargo &amp; Jeans</span>
             </button>
-            <button type="button" data-cat="phu-kien" class="cat-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-label-lg transition-colors">
+            <button type="button" data-cat="phu-kien" class="cat-pill px-3 py-1.5 md:px-4 md:py-2 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant/80 hover:text-light-on-surface font-label text-xs md:text-label-lg transition-colors">
               <span data-design-text-token="label-lg">Phụ kiện</span>
             </button>
           </div>
         </div>
 
         <!-- 2. BỐ CỤC 2 CỘT (24% BỘ LỌC TRÁI - 76% LƯỚI SẢN PHẨM PHẢI) -->
-        <div class="grid grid-cols-1 lg:grid-cols-[24fr_76fr] gap-gutter-xl items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-[24fr_76fr] gap-6 md:gap-gutter-xl items-start">
 
           <!-- CỘT BỘ LỌC BÊN TRÁI (24%) -->
-          <aside aria-label="Bộ lọc sản phẩm" class="rounded-xl bg-light-surface-container p-gutter-lg border border-light-outline-variant/80 flex flex-col gap-gutter-lg">
+          <aside aria-label="Bộ lọc sản phẩm" class="rounded-xl bg-light-surface-container p-4 md:p-gutter-lg border border-light-outline-variant/80 flex flex-col gap-5 md:gap-gutter-lg">
             <div class="flex items-center justify-between border-b border-light-outline-variant/60 pb-3">
               <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bộ lọc</h2>
               <button type="button" id="reset-filters-btn" class="font-label text-label-md text-light-on-surface hover:text-starlight-gold underline underline-offset-4">
@@ -316,14 +329,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </div>
 
-            <!-- Lưới sản phẩm 3 cột -->
-            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Lưới sản phẩm 2 cột (Mobile) / 3 cột (Desktop) -->
+            <div id="products-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-gutter-xl items-stretch">
 
               <!-- SP 1 -->
-              <article data-prod-card data-cat="hoodie" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="hoodie" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmgrah9Ht6eFxGzWWpdov3clbNiyFHctThLwRVOA7TtfPvOMw6p8Bvvze9quASLhe0t-LAOfUg4yGyUYJPL-7dzR6MRnV1CIOcxcMYfM3V9g7T3Ry2ut-0Xn7ckoPSZssIJvGNCAnsc0dal58bRQcvES1fNG56H3zCxbyfSI66Hs8hMXFMgUCGkXq7qhoKZYxObU6W_GN7K31RUNwDHa4fTWSZL7yix97gS42U_OwaYwpd02-4ncFs0jDyag" alt="Hoodie Boxy Đen Khói" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBREAhG92Ivpw3CRI8hQE8nqHIDjo3OdicfU_eR9eBg_aqJj9Tn7Bz7eK36YZl55cKUu2H43qhVK9ZArtQusrI0u-ZCYC_a7uK834W3QzzYODSERqjNt4FEjQCiox-JGmANuaGToCCdNb2OseV6K_FtaDRomXqhVnFzaNHbNNKa3YmaZR6GakRRzb80Jt0QkNpL9HoB9ETV_NLPchDo-_T3OZ3l71ZmyCxiiC9RRoG96ahZTYHa3pIFMPhwMg" alt="Hoodie Boxy Đen Khói" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
                       <button type="button" data-add-to-cart="Hoodie Boxy Đen Khói" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
@@ -348,13 +361,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <article data-prod-card data-cat="ao-khoac" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface p-3 border border-urban-dark/30 card-hover-shadow transition-all duration-state-change">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_3BW1h-zYz85pm-qwaHrE1TJNov9OGInxfQvynVwTPGRQslCVGUZEAYIHNnDtGd3-ljwTffGEVgJ1xmemHanOUx2wuUTWHEw_RW7d_S1R4W78odiYTEtWihkTelDe_AQ_07pc-O2KHTV534ve3lQ9_TNFJEFFs4o2OvvwKcdTtEWmudIU3Lr3d-HiTQzK7EqlSq1vWXR2Pi4nSB0z4TIjeBgY1z63LwfQIDaXHQbLBTu-otle-kXJ3g" alt="Áo khoác Bomber Urban Gold" class="w-full h-full object-cover">
-                    <div class="absolute inset-x-2.5 bottom-2.5 flex items-center gap-1.5">
-                      <button type="button" data-add-to-cart="Áo khoác Bomber Urban Gold" class="flex-1 inline-flex items-center justify-center px-2.5 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors whitespace-nowrap">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcXUIDTM6_bwzsO6brrkQ0K-BMUeF06PrXIkYhtvvo7-ydypEfQsuI6sjis-xODYNum64ak-6TZMCD-j3d0cv5YleAeYh9wTSHt_ISdo3_QsPSeuJs5VIMNy7dR4a3dNEHTL8vpn5MIUebcEc_AtIiehD_s2Dx2ThkPifLKxkWxgH1izlolAov24bKVQWghwf7NbyjNn1sugwvxCpSisECEa0dqTMdscV84qqpVpQN_dY_Jm2Eq9Itqw" alt="Áo khoác Bomber Urban Gold" class="w-full h-full object-cover">
+                    <div class="absolute inset-x-2 bottom-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-1.5">
+                      <button type="button" data-add-to-cart="Áo khoác Bomber Urban Gold" class="flex-1 inline-flex items-center justify-center px-2 py-1.5 md:px-2.5 md:py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-xs md:text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors whitespace-nowrap">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
                       </button>
-                      <a href="../fitting-room/FittingRoom.html" class="inline-flex items-center gap-1 px-2.5 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors whitespace-nowrap">
-                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">checkroom</span>
+                      <a href="../fitting-room/FittingRoom.html" class="inline-flex items-center justify-center gap-1 px-2 py-1.5 md:px-2.5 md:py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-xs md:text-label-md hover:bg-light-secondary transition-colors whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">checkroom</span>
                         <span data-design-text-token="label-md">Thử đồ nhanh</span>
                       </a>
                     </div>
@@ -370,10 +383,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 3 -->
-              <article data-prod-card data-cat="quan-cargo" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="quan-cargo" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAfYrsKu28I2muL91JYTSJOQoje8s4N0g-34YKwRYuELH9E2QbSSym00Y_YerpY2YP81THx2sCU6aeCwkiHVMJALk5In365P-LY8D7STfCCjszH8BjH_NRtK8TveYLeGYheglzqyG_fAHnFxxLIOxE6uJ6X-k439QZ6wx8HZ9Sv2nXf967Nj6s7suTeVlY-9SX7vMUcRTSBlc286_dOafpt7wYN7UJz6aquUxHwRUeySnV7hx3ZR4" alt="Quần Cargo Túi Hộp" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBq4p_Spg43Q4_BoVWZXGkc1QreVYanlApcfIOzOatf7d7XOCFZVz0XiJ8zWUyDWVN6paBQ41WULZK3P8ho6Ui294NQl7-KvV5bGLq2y4u2n_GmGsxOUDyWvaVky7nCEMTaV7gtKvKz4bg6GZ72LCuAUHxw-8rAa9NFiI6a2I0NuY31jjh-o3WtqQVB4MWEO78JZBiFEf9gBIaazP_KAbUwGT_lD3A98t_vaSBcSirsNYytID6zin0" alt="Quần Cargo Túi Hộp" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
                       <button type="button" data-add-to-cart="Quần Cargo Túi Hộp" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
@@ -394,12 +407,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 4 -->
-              <article data-prod-card data-cat="ao-thun" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="ao-thun" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqK20U9xPvJTbyNapYAB6tsQKDs2aaaShSxEK5m5LC4KjS4-MpBQHm0GDW7PXE-pKsUhlDJymIVqFj8xFxr_GDZGuCwL7AzoiJPsqjzDSAqrQS946RDd3Kvp3C5KilsGZiEUkAwmOUPrJswcZhPy3_XUgH-eV3Qi7z_8YcwPBAt_3vic37w8_LXHN48rnJhenLOmNWsP9KsQxKPUFgB0seD-u329z7204lKNjueGfLDuInYDIQ_fEN" alt="Áo thun Graphic TÊ TÊ SHOP" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDb6QPNaCiLf_cWsZrJ7SgBD9E7B5WfjwtJyBI7g7u_sZx8O2H8LeXLydWR0F09aKRmeAYLKmuOwAoC1fSrJYCoDd0PZF2sSFJwKna86EZY2SnK5kCf5SgfjWKTW1NJ6l0hkeImjrpsr9zhtI1zKDLc-eE6lEUokRiQDoLzP9SDTktU4edC3Ddn9dE4_OyCVLkE-QXughLfklccXz9Zp_RX6PtpEtUSC07IIwkqmt8MMRaYfXyDO5k5" alt="Áo thun Graphic Tê Tê" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
-                      <button type="button" data-add-to-cart="Áo thun Graphic TÊ TÊ SHOP" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                      <button type="button" data-add-to-cart="Áo thun Graphic Tê Tê" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
                       </button>
                       <a href="../fitting-room/FittingRoom.html" aria-label="Thử đồ nhanh" class="inline-flex items-center gap-1 px-3 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
@@ -408,7 +421,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                       </a>
                     </div>
                   </div>
-                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Áo thun Graphic TÊ TÊ SHOP</h3>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Áo thun Graphic Tê Tê</h3>
                   <p class="font-body text-body-md text-light-on-surface-variant mt-0.5 tabular-nums" data-design-text-token="body-md">450.000₫</p>
                 </div>
                 <div class="flex items-center gap-2 pt-3">
@@ -418,10 +431,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 5 -->
-              <article data-prod-card data-cat="quan-cargo" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="quan-cargo" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVd9MjEPcKVpDT2O3ojKZ1d7P--Cy1_90Yo0gDRg55205stRuKTSXZ6BVAaPCYt5zc6_Ruf-c8X4bAE1KLl3pHsLRXVEJeT1XoQydvrcLhO7Coi1zruZOukoPtB88Educ0x4Gj_5ysTSr3K8sFdE9Hlv-lqeq6efimDv1auTpdVQ6Hm7sUw0PAeANo1DYW9M_jR-AVojDN6T2177lkbxsHtQsvHQWT2NahhuHoeAc9SD6e99I6" alt="Quần Jeans Ống Rộng Wash" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeKsjilnne-tQQS2mqBeJ9IrV748zh_D2-g2Di7OuQOU_u5uvIsAFN6tOgTvIXbJWpM6onX547mIRERbOw5d-zdgR6dAUgRfulkbjl30BhhUvbdknaiigO_sFDH1kBQpFgO6HJw1AR5NNX1Xz4FHQI2-cU1ZqbSYrxul6yfmAF9TGqkXGKXgWNwb1Vk2xi9o0p63vYcDKxlRFufPEvGXj7X8NsT1gnDciXIecVy6iQmQoiECVo" alt="Quần Jeans Ống Rộng Wash" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
                       <button type="button" data-add-to-cart="Quần Jeans Ống Rộng Wash" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
@@ -442,10 +455,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 6 -->
-              <article data-prod-card data-cat="ao-khoac" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="ao-khoac" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBshP4Mh7UY9PkYgeYrhzkVYaqyfuAQvu2pdvITO_8R0PZxVMG6TvLGg6yPwXcNYxjtlxy1F6x7cV0uTytk-3aazTJp3VyMUwoxlRaPgpIDcy9bFcejECdlS3SQLSW-Q778egYGXH-Y4fOV1pXvkvv0p3RiS3CP3lOqgW4pGHSNJJRO8yhucc7FdTM59Cp_axrCaS70fdtF8uCTjVBBVbp6OvMECO_YNli90yKNs3zREz1hXRcjkaOTXI0" alt="Áo khoác Varsity Bê Tông" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlvSwRKgmEBgD8ObYmOtmaJa2MuMFN_08yJ7yRGiVuM420EqukyGI2dam1rRnOdPALJyznJ6e3a3hWS4kZh68HleEJQA4LrsoLfauYomvjrTGEcxa7c9tZqCx7eHRBTUZnipHG30_XhyFY4UmvcfTyjW3GAeMF-aWnDG1u7IAZVj2JkHjY8mjMQDazap56X3H3p1Iqyf9PzRF8RmKTgTNH2W0E8Ug3fL4w08HVZK5Yj-Zh0LjJf-4iSHg" alt="Áo khoác Varsity Bê Tông" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
                       <button type="button" data-add-to-cart="Áo khoác Varsity Bê Tông" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
@@ -466,10 +479,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 7 -->
-              <article data-prod-card data-cat="ao-khoac" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="ao-khoac" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmydADfwIYyjubh3tdkv5g5bcE0K4gjZW-Q3iuXBw6t-O2Zfsr8yyepanlQIx3emsrwYX5dyeSibJ0nPS18fFV7OGk3631suBjIN63kyc1SKStpQjlCrsBxzcC6utR6JHAOBTlXAkz42daYgPwP0zaqtNMcNfbD4jIgDMoJ_I63Ex8DqIEvUuGyFk_xF0MukhcgPKnEs7zzfmg7DyA3UK4fJZcIevmJj_WDl7iOwsv8tor-sebR0tktrMU7MmP" alt="Overshirt Kẻ Urban Gold" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDzuzZWu5d3ig6DxWC_Sd--E2sdIL10a2XspVn1xYDipLHCzu0Xooi6RFQVe7NiDtYvTGN4h0_D2roe7rKObXdjuLgzwTczJ4d90j-qUo2Gib89nCJCf6srHNeP7FraQI8xyVIBxNltYqWcEnkxZ5KE6g3YmMCD2DypB1N6PANBY3AXrCmOeCn-I4uGeZewc2YqrbGaGT8-H7EYBvtZqwZEIKyGq8AvyjMicWh4jMWphHzHOjFCimza5N5uaQT" alt="Overshirt Kẻ Urban Gold" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
                       <button type="button" data-add-to-cart="Overshirt Kẻ Urban Gold" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
@@ -490,10 +503,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 8 -->
-              <article data-prod-card data-cat="phu-kien" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="phu-kien" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOxN3wuv4edcWZvSMUfPs87MhCkLNB74FGg1g087fSeQnhBjTliElmz78b3oyRMYYptp5AU1EWlxbwxigth96I9H2sMxvkTnM9mH2KnLREa8muGeLHFY3gwOdB6ftZNVHbZXtYnipX5GTOI_c6MmXT7x35NN2eciLRVV1PfJP41MQz4jKy8d6uqIESykUHXrf7q46PxvdWTOYPjd6FJU_ifGi_wVLPA0zQAyyJAFt4pDpRUPQ-fS1FtKQ" alt="Túi Đeo Chéo Technical" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvInTmaXOlhgFx7_fORGyjLHyqHyd03yHa8wf15mVP-JY0L9EFSRoEhjhtVfNLgnGMKtRWMnLcKv-NPa8-PG7G9AuQUSOx4kk_UX4qWe95ClTvFBOu78UyUCNA-245YbUNnbcXwxdaaNUYENPTbiLZRh-LT28AUXC1XsyYPf__lupXwRuU2A-Lz-x5t3CVqeVkO5yfoNtMkYpOotqUsr77Er2a0tNrHGOEutyFQntSIGXzLkomRqqzlXY" alt="Túi Đeo Chéo Technical" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
                       <button type="button" data-add-to-cart="Túi Đeo Chéo Technical" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
@@ -513,12 +526,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </article>
 
               <!-- SP 9 -->
-              <article data-prod-card data-cat="phu-kien" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-3 transition-all duration-state-change hover:card-hover-shadow">
+              <article data-prod-card data-cat="phu-kien" class="group h-full flex flex-col justify-between rounded-xl bg-light-surface-container p-2.5 md:p-3 transition-all duration-state-change hover:card-hover-shadow">
                 <div>
                   <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-light-surface-container-low mb-3.5">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMZs_8pWIFXmsaGJhHYYtGjuGZJ7-Ne0FGnMh0-z97TIHkqe0wZZzH40L3Y1BqmHgy4q9Xip-ofqPgGSi4cCuJZyAVoD-ohI1xluMNMUHAM8S-QRDhUgEPnv-0JVmNiS2Qrz6F64K-yckz9hWL1KUMc1lu-9cRH49zVaPgdFYjaeYx-AoudUl8x2UXUEkqs8086otr0ZY7taiiO0NjY9Iu-BKS0uUlAhHXyhTvIg8b9Z1PqeJLl6HN" alt="Mũ Lưỡi Trai TÊ TÊ SHOP" class="w-full h-full object-cover">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrACB94TSYlBIvFl8LEn1oKdXmJdbRQ_3kO-fsFdVcKf7dQoM98gt3BdG1cUcM3FdA1OsReA00OwY8H7CcIKPYt5f6SjxL2OPXz8xsB-Wdr1Af4Rhxb4wW5ANZUyiz9wbNf0CiOv904Q_FDVLlfGnM-sx_339e1tc3iJ26sk9c5Zps0_ez52lkh8zeymc9kecrYQ7W_RlYVLLMwFMUnB9W3mvsBnUe0MQWo7fjnnmOvozDpZsAcY7NOk" alt="Mũ Lưỡi Trai Tê Tê" class="w-full h-full object-cover">
                     <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute inset-x-3 bottom-3 flex items-center gap-2">
-                      <button type="button" data-add-to-cart="Mũ Lưỡi Trai TÊ TÊ SHOP" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
+                      <button type="button" data-add-to-cart="Mũ Lưỡi Trai Tê Tê" class="flex-1 inline-flex items-center justify-center px-3 py-2 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-urban-dark hover:text-on-urban-dark transition-colors">
                         <span data-design-text-token="label-md">Thêm vào giỏ</span>
                       </button>
                       <a href="../fitting-room/FittingRoom.html" aria-label="Thử đồ nhanh" class="inline-flex items-center gap-1 px-3 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-md hover:bg-light-secondary transition-colors">
@@ -527,7 +540,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                       </a>
                     </div>
                   </div>
-                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mũ Lưỡi Trai TÊ TÊ SHOP</h3>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mũ Lưỡi Trai Tê Tê</h3>
                   <p class="font-body text-body-md text-light-on-surface-variant mt-0.5 tabular-nums" data-design-text-token="body-md">320.000₫</p>
                 </div>
                 <div class="flex items-center gap-2 pt-3">
@@ -563,9 +576,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </main>
 
-    <!-- FOOTER TỐI GIẢN 4 CỘT (ĐỒNG BỘ TOÀN BỘ TÊ TÊ SHOP) -->
+    <!-- FOOTER TỐI GIẢN 4 CỘT (ĐỒNG BỘ TOÀN BỘ Tê Tê Shop) -->
     <footer class="bg-urban-dark text-on-urban-dark border-t border-dark-outline-variant/40 mt-8">
-      <div class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin py-section">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
           <div class="flex flex-col gap-gutter-md">
             <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm">
@@ -575,7 +588,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <path d="M35 20.5L13 28.5C11.5 29 11.8 31 13.4 31H26.5V52C26.5 53.1 27.4 54 28.5 54H30.5C31.6 54 32.5 53.1 32.5 52V31H35" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                 <path d="M35 20.5L57 28.5C58.5 29 58.2 31 56.6 31H43.5V52C43.5 53.1 42.6 54 41.5 54H39.5C38.4 54 37.5 53.1 37.5 52V31H35" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
-              <span class="font-headline text-title-lg text-on-urban-dark uppercase tracking-widest" data-design-text-token="title-lg">TÊ TÊ SHOP</span>
+              <span class="font-headline text-title-lg text-on-urban-dark uppercase tracking-widest" data-design-text-token="title-lg">Tê Tê Shop</span>
             </a>
             <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
               Thương hiệu thời trang đường phố Urban đề cao phom dáng boxy cá tính, chất liệu heavyweight dày dặn và dấu ấn vàng ánh sao nổi bật.
@@ -602,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <h3 class="font-title text-title-md text-on-urban-dark mb-1" data-design-text-token="title-md">Liên hệ &amp; Kết nối</h3>
             <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">42 Nguyễn Trãi, Quận 1, TP. Hồ Chí Minh</p>
             <p class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">Hotline: 0901 234 567</p>
-            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">studio@TÊ TÊ SHOP.vn</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">studio@teteshop.vn</p>
             <div class="flex items-center gap-gutter-md pt-2">
               <a href="#top" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">Instagram</a>
               <a href="#top" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">Facebook</a>
@@ -612,7 +625,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="border-t border-dark-outline-variant/40 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
-          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 TÊ TÊ SHOP. Bật chất Urban mỗi ngày.</p>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 Tê Tê Shop. Bật chất Urban mỗi ngày.</p>
           <p class="font-label text-label-md text-starlight-gold uppercase tracking-wider" data-design-text-token="label-md">STREETWEAR / URBAN</p>
         </div>
       </div>
@@ -628,6 +641,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     (function () {
+      const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileNavDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileMenuToggle && mobileNavDrawer) {
+        mobileMenuToggle.addEventListener('click', function () {
+          const isOpen = !mobileNavDrawer.classList.contains('hidden');
+          mobileNavDrawer.classList.toggle('hidden');
+          mobileMenuToggle.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+
       const searchToggle = document.getElementById('header-search-toggle');
       const searchInput = document.getElementById('header-search-input');
       if (searchToggle && searchInput) {
@@ -705,5 +728,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     })();
   </script>
 
-<script src="app.js"></script>
+
 </body></html>

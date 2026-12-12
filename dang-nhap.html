@@ -132,78 +132,91 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
   </style>
 </head>
-<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-soft selection:text-on-sage-green">
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-soft selection:text-on-sage-green overflow-x-hidden">
+  <div class="min-h-[1024px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- HEADER CỐ ĐỊNH -->
     <header class="sticky top-0 z-40 w-full bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant/80">
-      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
-        <!-- Logo TÊ TÊ SHOP -->
-        <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1">
-          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-2 md:gap-gutter-lg">
+        <!-- Logo Tê Tê Shop -->
+        <a href="../home/Home.html" class="inline-flex items-center gap-2 md:gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1 shrink-0">
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0 md:w-9 md:h-9">
             <path d="M29 14C29 10.6863 31.6863 8 35 8C38.3137 8 40.5 10.5 40.5 13.2C40.5 16.5 36.5 18 35 20.5" stroke="#111111" stroke-width="2.2" stroke-linecap="round"></path>
             <path d="M35 16.5C37.2 16.5 39.2 14.8 39.8 12.6" stroke="#C89D4C" stroke-width="2.2" stroke-linecap="round"></path>
             <path d="M35 20.5L13 28.5C11.5 29 11.8 31 13.4 31H26.5V52C26.5 53.1 27.4 54 28.5 54H30.5C31.6 54 32.5 53.1 32.5 52V31H35" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
             <path d="M35 20.5L57 28.5C58.5 29 58.2 31 56.6 31H43.5V52C43.5 53.1 42.6 54 41.5 54H39.5C38.4 54 37.5 53.1 37.5 52V31H35" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
           <div class="flex flex-col leading-none">
-            <span class="font-headline text-title-lg uppercase tracking-widest text-light-on-surface" data-design-text-token="title-lg">TÊ TÊ SHOP</span>
-            <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-md">Streetwear / Urban</span>
+            <span class="font-headline text-base md:text-title-lg uppercase tracking-widest text-light-on-surface whitespace-nowrap" data-design-text-token="title-lg">Tê Tê Shop</span>
+            <span class="hidden sm:block font-label text-[10px] md:text-label-md uppercase tracking-wider text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-md">Streetwear / Urban</span>
           </div>
         </a>
 
         <!-- Menu ở giữa -->
         <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Trang chủ</a>
-          <a href="../products/Products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Sản phẩm</a>
-          <a href="../lookbook/Lookbook.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Phối đồ đẹp</a>
-          <a href="../fitting-room/FittingRoom.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Phòng thử đồ</a>
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="../products/Products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Sản phẩm</a>
+          <a href="../lookbook/Lookbook.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phối đồ đẹp</a>
+          <a href="../fitting-room/FittingRoom.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phòng thử đồ</a>
         </nav>
 
         <!-- Công cụ bên phải -->
-        <div class="flex items-center gap-gutter-md">
-          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1.5 transition-colors duration-state-change focus-within:border-light-primary">
-            <input id="header-search-input" type="search" aria-label="Tìm kiếm sản phẩm" placeholder="Tìm hoodie, cargo..." class="hidden w-40 bg-transparent border-none p-0 pr-2 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <div class="flex items-center gap-1.5 md:gap-gutter-md shrink-0">
+          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-2 py-1 md:px-2.5 md:py-1.5 transition-colors duration-state-change focus-within:border-light-primary">
+            <input id="header-search-input" type="search" aria-label="Tìm kiếm sản phẩm" placeholder="Tìm hoodie..." class="hidden w-24 sm:w-40 bg-transparent border-none p-0 pr-1.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
             <button id="header-search-toggle" type="button" aria-label="Mở tìm kiếm" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:text-starlight-gold transition-colors">
               <span class="material-symbols-outlined text-[20px]">search</span>
             </button>
           </form>
 
-          <a href="../cart/Cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <a href="../cart/Cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change shrink-0">
             <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
-            <span class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">5</span>
+            <span class="absolute -top-1 -right-1 min-w-[18px] md:min-w-[20px] h-4.5 md:h-5 px-1 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">5</span>
           </a>
 
-          <a href="#auth-section" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark ring-2 ring-starlight-gold font-label text-label-lg whitespace-nowrap">
+          <a href="#auth-section" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden md:inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark ring-2 ring-starlight-gold font-label text-label-lg whitespace-nowrap">
             <span data-design-text-token="label-lg">Đăng nhập / Đăng ký</span>
           </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
         </div>
       </div>
+
+      <!-- Menu trượt gọn gàng cho Mobile -->
+      <nav id="mobile-nav-drawer" aria-label="Menu di động" class="hidden lg:hidden border-t border-light-outline-variant/80 bg-light-surface px-4 py-4 flex-col gap-2">
+        <a href="../home/Home.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Trang chủ</a>
+        <a href="../products/Products.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Sản phẩm</a>
+        <a href="../lookbook/Lookbook.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phối đồ đẹp</a>
+        <a href="../fitting-room/FittingRoom.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phòng thử đồ</a>
+        <a href="#auth-section" class="mt-2 w-full inline-flex items-center justify-center px-4 py-3 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-lg">Đăng nhập / Đăng ký</a>
+      </nav>
     </header>
 
     <!-- NỘI DUNG CHÍNH: CHIA ĐÔI 50% TRÁI - 50% PHẢI -->
-    <main id="auth-section" class="flex-1 py-12 flex items-center">
-      <div class="w-full max-w-7xl mx-auto px-page-margin">
+    <main id="auth-section" class="flex-1 py-6 md:py-12 flex items-center">
+      <div class="w-full max-w-7xl mx-auto px-4 md:px-page-margin">
         <div class="grid grid-cols-1 lg:grid-cols-2 rounded-xl overflow-hidden border border-light-outline-variant/80 bg-light-surface-container">
 
           <!-- NỬA BÊN TRÁI (50%): ẢNH STREETWEAR + TRÍCH DẪN GÓC DƯỚI -->
-          <div class="relative min-h-[420px] lg:min-h-[640px] bg-urban-dark">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrARZNvQ8dTJAsi9yiuWdfJDJwz0cvyi4O5xVPdLSQ9O1ULOgEBqFejhaCk4JlV7QRmim2sKU6rZ8t_pbKu7vR7rTBkVJ_zlhMJ3JwqfvJBqe_kZfFloL-sW-FtkPUS7snthgZngpCwhAaKY7vGBQ1hzNLM2LYfYv6-dUphhxkhPrPTGefqp4eufnUcvuFyixrOExBYL15I8D53SZQ59f1dNGIVqBVcd7nw7bSeqKuLHqIQsew6PQ6Hx" alt="Người mẫu TÊ TÊ SHOPwear trong ánh sáng đô thị" class="absolute inset-0 w-full h-full object-cover">
+          <div class="relative min-h-[260px] md:min-h-[420px] lg:min-h-[640px] bg-urban-dark">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbLwLXoiFAVeLjiHwzB6WZlxeDYFQ9TOI6pgCGUhipexp9MLkpM7f22UUXkUHr_kI_DZ8pXL72pJobhLmu-cwjfHJt9SJgcmlLcV48n2rkIHGk3zz0BjzmigTyxsSJ3ZBQS1xvw9z3ICuI88F3si-FT5WbUmquNBrQWuRB41e0wQ4U2lcmhxWL94CxikR-r_NXV98OPQ25zm7ai3IQDgU2q9jPcI-9gmgj5FkCNS5fdT2muKdoi2fJ" alt="Người mẫu Tê Tê Shop Streetwear trong ánh sáng đô thị" class="absolute inset-0 w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-urban-dark/95 via-urban-dark/45 to-transparent"></div>
-            <div class="relative z-10 h-full flex flex-col justify-end p-8 lg:p-10">
+            <div class="relative z-10 h-full flex flex-col justify-end p-5 md:p-8 lg:p-10">
               <blockquote class="max-w-md flex flex-col gap-2">
-                <p class="font-headline text-headline-md text-on-urban-dark text-balance" data-design-text-token="headline-md">
+                <p class="font-headline text-lg md:text-headline-md text-on-urban-dark text-balance" data-design-text-token="headline-md">
                   “Mặc chất đường phố, giữ bản sắc riêng mỗi ngày”
                 </p>
                 <footer class="font-label text-label-md text-starlight-gold uppercase tracking-wider" data-design-text-token="label-md">
-                  TÊ TÊ SHOP — Streetwear / Urban
+                  Tê Tê Shop — Streetwear / Urban
                 </footer>
               </blockquote>
             </div>
           </div>
 
           <!-- NỬA BÊN PHẢI (50%): NỀN XÁM KHÓI #F2F2F0, KHUNG BIỂU MẪU Ở CHÍNH GIỮA -->
-          <div class="bg-light-surface flex items-center justify-center p-8 lg:p-14">
+          <div class="bg-light-surface flex items-center justify-center p-5 sm:p-8 lg:p-14">
             <div class="w-full max-w-md flex flex-col gap-gutter-lg">
 
               <!-- 2 Tab chuyển đổi: Đăng nhập / Đăng ký -->
@@ -219,7 +232,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <!-- FORM ĐĂNG NHẬP -->
               <form id="login-form" class="flex flex-col gap-gutter-md">
                 <div class="flex flex-col gap-1 mb-1">
-                  <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Chào mừng trở lại TÊ TÊ SHOP</h1>
+                  <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Chào mừng trở lại Tê Tê Shop</h1>
                   <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
                     Đăng nhập để lưu tủ đồ Streetwear và theo dõi các đợt Drop mới.
                   </p>
@@ -258,7 +271,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <!-- FORM ĐĂNG KÝ (ẨN MẶC ĐỊNH) -->
               <form id="register-form" class="hidden flex-col gap-gutter-md">
                 <div class="flex flex-col gap-1 mb-1">
-                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Gia nhập TÊ TÊ SHOP Club</h2>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Gia nhập Tê Tê Shop Club</h2>
                   <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
                     Tạo tài khoản để nhận quyền truy cập sớm các bộ sưu tập Drop giới hạn.
                   </p>
@@ -325,7 +338,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- FOOTER URBAN DARK 4 CỘT -->
     <footer class="bg-urban-dark text-on-urban-dark mt-8">
-      <div class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin py-section">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
           <div class="flex flex-col gap-gutter-md">
             <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm">
@@ -335,7 +348,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <path d="M35 20.5L13 28.5C11.5 29 11.8 31 13.4 31H26.5V52C26.5 53.1 27.4 54 28.5 54H30.5C31.6 54 32.5 53.1 32.5 52V31H35" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                 <path d="M35 20.5L57 28.5C58.5 29 58.2 31 56.6 31H43.5V52C43.5 53.1 42.6 54 41.5 54H39.5C38.4 54 37.5 53.1 37.5 52V31H35" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
-              <span class="font-headline text-title-lg uppercase tracking-widest text-on-urban-dark" data-design-text-token="title-lg">TÊ TÊ SHOP</span>
+              <span class="font-headline text-title-lg uppercase tracking-widest text-on-urban-dark" data-design-text-token="title-lg">Tê Tê Shop</span>
             </a>
             <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
               Thương hiệu thời trang Streetwear / Urban dành cho thế hệ trẻ cá tính — phom dáng boxy, cargo và denim wash sắc nét.
@@ -362,7 +375,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <h3 class="font-title text-title-md text-on-urban-dark mb-1" data-design-text-token="title-md">Liên hệ &amp; Kết nối</h3>
             <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">42 Nguyễn Trãi, Quận 1, TP. Hồ Chí Minh</p>
             <p class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">Hotline: 0901 234 567</p>
-            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">studio@TÊ TÊ SHOP.vn</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">studio@teteshop.vn</p>
             <div class="flex items-center gap-gutter-md pt-2">
               <a href="#auth-section" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">Instagram</a>
               <a href="#auth-section" class="font-label text-label-md text-starlight-gold hover:underline underline-offset-4" data-design-text-token="label-md">Facebook</a>
@@ -372,7 +385,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="border-t border-dark-outline-variant mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
-          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 TÊ TÊ SHOP. Bật chất Urban mỗi ngày.</p>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 Tê Tê Shop. Bật chất Urban mỗi ngày.</p>
           <p class="font-label text-label-md text-starlight-gold uppercase tracking-wider" data-design-text-token="label-md">Streetwear / Urban</p>
         </div>
       </div>
@@ -388,6 +401,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     (function () {
+      const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileNavDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileMenuToggle && mobileNavDrawer) {
+        mobileMenuToggle.addEventListener('click', function () {
+          const isOpen = !mobileNavDrawer.classList.contains('hidden');
+          mobileNavDrawer.classList.toggle('hidden');
+          mobileMenuToggle.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+
       const searchToggle = document.getElementById('header-search-toggle');
       const searchInput = document.getElementById('header-search-input');
       if (searchToggle && searchInput) {
@@ -474,13 +497,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (loginForm) {
         loginForm.addEventListener('submit', function (e) {
           e.preventDefault();
-          showToast('Đăng nhập thành công vào TÊ TÊ SHOP');
+          showToast('Đăng nhập thành công vào Tê Tê Shop');
         });
       }
       if (registerForm) {
         registerForm.addEventListener('submit', function (e) {
           e.preventDefault();
-          showToast('Tạo tài khoản TÊ TÊ SHOP thành công');
+          showToast('Tạo tài khoản Tê Tê Shop thành công');
         });
       }
       document.querySelectorAll('[data-social-btn]').forEach(function (btn) {
@@ -491,5 +514,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     })();
   </script>
 
-<script src="app.js"></script>
+
 </body></html>
