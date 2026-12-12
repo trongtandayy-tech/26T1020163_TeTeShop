@@ -139,7 +139,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <header class="sticky top-0 z-40 w-full bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant/80">
       <div class="max-w-7xl mx-auto px-4 md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-2 md:gap-gutter-lg">
         <!-- Logo Tê Tê Shop -->
-        <a href="../home/Home.html" class="inline-flex items-center gap-2 md:gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1 shrink-0">
+        <a href="index.html" class="inline-flex items-center gap-2 md:gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md py-1 shrink-0">
           <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0 md:w-9 md:h-9">
             <path d="M29 14C29 10.6863 31.6863 8 35 8C38.3137 8 40.5 10.5 40.5 13.2C40.5 16.5 36.5 18 35 20.5" stroke="#111111" stroke-width="2.2" stroke-linecap="round"></path>
             <path d="M35 16.5C37.2 16.5 39.2 14.8 39.8 12.6" stroke="#C89D4C" stroke-width="2.2" stroke-linecap="round"></path>
@@ -154,10 +154,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <!-- Menu ở giữa -->
         <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Trang chủ</a>
-          <a href="../products/Products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Sản phẩm</a>
-          <a href="../lookbook/Lookbook.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phối đồ đẹp</a>
-          <a href="../fitting-room/FittingRoom.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phòng thử đồ</a>
+          <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="san-pham.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Sản phẩm</a>
+          <a href="lookbook.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phối đồ đẹp</a>
+          <a href="phong-thu-do.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Phòng thử đồ</a>
         </nav>
 
         <!-- Công cụ bên phải -->
@@ -174,7 +174,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span id="header-cart-count" class="absolute -top-1 -right-1 min-w-[18px] md:min-w-[20px] h-4.5 md:h-5 px-1 rounded-full bg-starlight-gold text-on-starlight-gold font-label text-label-md flex items-center justify-center tabular-nums" data-design-text-token="label-md">5</span>
           </button>
 
-          <a href="../auth/Auth.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden md:inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors duration-state-change whitespace-nowrap">
+          <a href="dang-nhap.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden md:inline-flex items-center justify-center px-4 py-2 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors duration-state-change whitespace-nowrap">
             <span data-design-text-token="label-lg">Đăng nhập / Đăng ký</span>
           </a>
 
@@ -186,11 +186,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Menu trượt gọn gàng cho Mobile -->
       <nav id="mobile-nav-drawer" aria-label="Menu di động" class="hidden lg:hidden border-t border-light-outline-variant/80 bg-light-surface px-4 py-4 flex-col gap-2">
-        <a href="../home/Home.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Trang chủ</a>
-        <a href="../products/Products.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Sản phẩm</a>
-        <a href="../lookbook/Lookbook.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phối đồ đẹp</a>
-        <a href="../fitting-room/FittingRoom.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phòng thử đồ</a>
-        <a href="../auth/Auth.html" class="mt-2 w-full inline-flex items-center justify-center px-4 py-3 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors">Đăng nhập / Đăng ký</a>
+        <a href="index.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Trang chủ</a>
+        <a href="san-pham.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Sản phẩm</a>
+        <a href="lookbook.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phối đồ đẹp</a>
+        <a href="phong-thu-do.html" class="px-3 py-2.5 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors">Phòng thử đồ</a>
+        <a href="dang-nhap.html" class="mt-2 w-full inline-flex items-center justify-center px-4 py-3 rounded-md bg-urban-dark text-on-urban-dark font-label text-label-lg hover:bg-starlight-gold hover:text-on-starlight-gold transition-colors">Đăng nhập / Đăng ký</a>
       </nav>
     </header>
 
@@ -200,7 +200,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <!-- Breadcrumb nhỏ trên cùng -->
         <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
-          <a href="../home/Home.html" class="hover:text-light-on-surface transition-colors" data-design-text-token="label-md">Trang chủ</a>
+          <a href="index.html" class="hover:text-light-on-surface transition-colors" data-design-text-token="label-md">Trang chủ</a>
           <span aria-hidden="true">/</span>
           <span class="text-light-on-surface" data-design-text-token="label-md">Giỏ hàng của bạn</span>
         </nav>
@@ -208,7 +208,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <!-- Tiêu đề lớn -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 md:gap-gutter-md mb-6 md:mb-8">
           <h1 id="cart-page-title" class="font-headline text-2xl md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Giỏ hàng của bạn (5 sản phẩm)</h1>
-          <a href="../products/Products.html" class="font-label text-label-lg text-light-on-surface hover:text-starlight-gold underline underline-offset-4 whitespace-nowrap" data-design-text-token="label-lg">
+          <a href="san-pham.html" class="font-label text-label-lg text-light-on-surface hover:text-starlight-gold underline underline-offset-4 whitespace-nowrap" data-design-text-token="label-lg">
             ← Tiếp tục xem đồ
           </a>
         </div>
@@ -436,7 +436,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </p>
               </div>
 
-              <a href="../fitting-room/FittingRoom.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-light-surface hover:text-light-on-surface transition-colors">
+              <a href="phong-thu-do.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-starlight-gold text-on-starlight-gold font-label text-label-md hover:bg-light-surface hover:text-light-on-surface transition-colors">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">accessibility_new</span>
                 <span data-design-text-token="label-md">Thử đồ ngay tại Phòng Thử Đồ</span>
               </a>
@@ -494,7 +494,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="max-w-7xl mx-auto px-4 md:px-page-margin py-section">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
           <div class="flex flex-col gap-gutter-md">
-            <a href="../home/Home.html" class="inline-flex items-center gap-gutter-sm">
+            <a href="index.html" class="inline-flex items-center gap-gutter-sm">
               <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
                 <path d="M29 14C29 10.6863 31.6863 8 35 8C38.3137 8 40.5 10.5 40.5 13.2C40.5 16.5 36.5 18 35 20.5" stroke="#F2F2F0" stroke-width="2.2" stroke-linecap="round"></path>
                 <path d="M35 16.5C37.2 16.5 39.2 14.8 39.8 12.6" stroke="#C89D4C" stroke-width="2.2" stroke-linecap="round"></path>
@@ -510,10 +510,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="flex flex-col gap-gutter-sm">
             <h3 class="font-title text-title-md text-on-urban-dark mb-1" data-design-text-token="title-md">Liên kết nhanh</h3>
-            <a href="../home/Home.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Trang chủ</a>
-            <a href="../home/Home.html#san-pham-noi-bat" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Sản phẩm nổi bật</a>
-            <a href="../home/Home.html#goc-phoi-do" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Góc phối đồ đẹp</a>
-            <a href="../fitting-room/FittingRoom.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Phòng thử đồ</a>
+            <a href="index.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Trang chủ</a>
+            <a href="index.html#san-pham-noi-bat" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Sản phẩm nổi bật</a>
+            <a href="index.html#goc-phoi-do" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Góc phối đồ đẹp</a>
+            <a href="phong-thu-do.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-starlight-gold transition-colors" data-design-text-token="body-md">Phòng thử đồ</a>
           </div>
 
           <div class="flex flex-col gap-gutter-sm">
@@ -723,4 +723,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
+  <script src="app.js"></script>
 </body></html>
